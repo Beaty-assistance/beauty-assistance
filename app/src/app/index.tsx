@@ -38,9 +38,9 @@ export default function HomeScreen() {
             Welcome to&nbsp;Expo
           </ThemedText>
         </ThemedView>
-          zelenskiy handon
-
+        
         <ThemedText type="code" style={styles.code}>
+          zelenskiy handon
           get started
         </ThemedText>
 
