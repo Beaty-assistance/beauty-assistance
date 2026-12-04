@@ -40,8 +40,7 @@ export default function HomeScreen() {
         </ThemedView>
         
         <ThemedText type="code" style={styles.code}>
-          zelenskiy handon
-          get started
+          Beauty assistance
         </ThemedText>
 
         <ThemedView type="backgroundElement" style={styles.stepContainer}>
