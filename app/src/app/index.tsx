@@ -38,9 +38,9 @@ export default function HomeScreen() {
             Welcome to&nbsp;Expo
           </ThemedText>
         </ThemedView>
-
+        
         <ThemedText type="code" style={styles.code}>
-          get started
+          Beauty assistance
         </ThemedText>
 
         <ThemedView type="backgroundElement" style={styles.stepContainer}>
